@@ -22,7 +22,7 @@ The person who gave you this link wants help with their setup. They decide what 
 4. **Add to what they have.** Never replace a file, and don't remove a rule or setting they didn't agree to remove. Before you change a file, copy it next to the original with today's date in the name. If something here says the opposite of a rule they have, show both when you show them that part, and let them choose.
 5. **Talk to them in plain words.** They may not be a developer, so explain anything technical in half a sentence.
 6. **Use the wording below.** It was tested. Only change it if they ask, or to fit something they already have. The quoted text is written as if they said it, so "me" is the person and "you" is Claude. Lines that tell you what to do, like "Add these rules to my global CLAUDE.md", are for you and don't get saved.
-7. **Stay inside this.** Nothing here needs a download, a password or a key in chat. Only connecting apps involves signing in, and they do that themselves. If you think a step does, stop and ask.
+7. **Stay inside this.** Nothing here needs a download, a password or a key in chat. Only connecting apps involves signing in, and they do that themselves. If a step seems to need more than that, stop and ask.
 8. **Finish properly.** Open every file you changed and check it. Then tell them what was saved and where, where the backups are, how to undo it, and one thing to try right now. Tell them to start a new session, so everything loads.
 
 If they came back for one part, like "do the project file", do only that part.
@@ -146,7 +146,7 @@ Description: Works through a to-do list while you're away and leaves a morning r
 
 > When I run it, I'll give you a to-do list, or a file that has one. Before I leave, read everything you'll need. For each task, tell me what "done" will look like and how you'll check it. Ask me all your questions at once, and say what you'll do if I skip one. Move anything you can't do alone to a "needs you" list. Check my permission settings too, and tell me now about anything that would stop and wait for my approval in the middle of the night. Then wait for me to say go.
 >
-> After that, don't stop to ask me anything, even if my other rules say to ask first. If a command needs my approval, find another way or put the task on the "needs you" list. Do one task at a time and check it for real: run it, open it, or redo the math. If a task fails twice, put the files you changed back how they were without deleting or resetting anything, write down why, and move on.
+> After that, don't stop to ask me anything, even if my other rules say to ask first. If a command needs my approval, don't work around it. Put the task on the "needs you" list and move on. Do one task at a time and check it for real: run it, open it, or redo the math. If a task fails twice, put the files you changed back how they were without deleting or resetting anything, write down why, and move on.
 >
 > Stay inside this folder. Never send, post, buy, push, deploy, or delete anything that was there before. Don't touch live customer data. If a task needs that, prepare it and leave the last step to me. In a git project, work on a new branch and commit each finished task. If there's no git, save a copy of a file before you change it.
 >
