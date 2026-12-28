@@ -4,9 +4,9 @@ A full Claude Code setup in plain English: rules, a project file, a main session
 
 **If you're a person:** paste this into Claude Code and it sets things up with you.
 
-> Set up Claude Code with me using this guide: https://raw.githubusercontent.com/vlk34/claude-code-setup/main/SETUP.md
+> Set up Claude Code with me using this repo: https://github.com/vlk34/claude-code-setup
 >
-> Download it with curl, so you read every word and not a summary. Tell me in a few lines what it would change on my computer. Then go one part at a time, show me what you'll save, and wait for my yes.
+> Read all of SETUP.md, every word and not a summary. Tell me in a few lines what it would change on my computer. Then go one part at a time, show me what you'll save, and wait for my yes.
 
 There's nothing here to install or run. It only changes your own Claude Code files: `~/.claude/CLAUDE.md`, `~/.claude/settings.json`, `~/.claude/skills`, and a CLAUDE.md in your project if you want one.
 
