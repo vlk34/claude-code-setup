@@ -1,6 +1,6 @@
 # Claude Code setup by volkan.js
 
-A full Claude Code setup in plain English: rules, a project file, a main session, safety settings and 9 skills. The readable version, with examples, is at https://newsletter.volkanjs.com/claude-code-setup
+A full Claude Code setup in plain English: rules, a project file, a main session, safety settings and 9 skills. The readable version, with examples, is at https://volkanjs.com/claude-code-setup
 
 **If you're a person:** paste this into Claude Code and it sets things up with you.
 
@@ -271,4 +271,4 @@ Optional, and it takes longer because they have to sign in to things. Offer it l
 
 ---
 
-Made for the readers of git pull, a free Monday email about Claude Code and AI agents: https://newsletter.volkanjs.com
+Made for the readers of git pull, a free Monday email about Claude Code and AI agents: https://volkanjs.com
